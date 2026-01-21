@@ -36,6 +36,11 @@ You can generate this file using the command `aio app use`.
 ## please provide your Adobe I/O Runtime credentials
 # AIO_RUNTIME_AUTH=
 # AIO_RUNTIME_NAMESPACE=
+
+## Adobe IMS Configuration (required for service token authentication)
+IMS_CLIENT_ID=your_client_id_here
+IMS_CLIENT_SECRET=your_client_secret_here
+IMS_SCOPE=AdobeID,openid,read_organizations,additional_info.projectedProductContext,additional_info.roles,adobeio_api,read_client_secret,manage_client_secrets,event_receiver_api,org.read,profile,commerce.accs,email
 ```
 
 ### `app.config.yaml`

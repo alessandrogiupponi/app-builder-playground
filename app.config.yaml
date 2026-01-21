@@ -12,6 +12,9 @@ application:
             runtime: nodejs:16
             inputs:
               LOG_LEVEL: debug
+              IMS_CLIENT_ID: $IMS_CLIENT_ID
+              IMS_CLIENT_SECRET: $IMS_CLIENT_SECRET
+              IMS_SCOPE: $IMS_SCOPE
             annotations:
               require-adobe-auth: false
               final: true
@@ -22,6 +25,9 @@ application:
             inputs:
               LOG_LEVEL: debug
               apiKey: $SERVICE_API_KEY
+              IMS_CLIENT_ID: $IMS_CLIENT_ID
+              IMS_CLIENT_SECRET: $IMS_CLIENT_SECRET
+              IMS_SCOPE: $IMS_SCOPE
             annotations:
               require-adobe-auth: false
               final: true
@@ -31,6 +37,9 @@ application:
             runtime: nodejs:16
             inputs:
               LOG_LEVEL: debug
+              IMS_CLIENT_ID: $IMS_CLIENT_ID
+              IMS_CLIENT_SECRET: $IMS_CLIENT_SECRET
+              IMS_SCOPE: $IMS_SCOPE
             annotations:
               require-adobe-auth: false
               final: true

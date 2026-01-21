@@ -38,7 +38,7 @@ async function main(params) {
         if (!token) {
             logger.info('No user token provided. Falling back to Service Token.')
             try {
-                token = await getIMSBearerToken()
+                token = await getIMSBearerToken(params.IMS_CLIENT_ID, params.IMS_CLIENT_SECRET, params.IMS_SCOPE)
                 logger.info('Successfully retrieved Service Token')
             } catch (e) {
                 logger.error('Failed to retrieve Service Token', e)

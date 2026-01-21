@@ -137,12 +137,12 @@ function errorResponse(statusCode, message, logger) {
  * @returns {Promise<string>} the access token.
  *
  */
-async function getIMSBearerToken() {
+async function getIMSBearerToken(clientId, clientSecret, scope) {
   const params = new URLSearchParams()
   params.append('grant_type', 'client_credentials')
-  params.append('client_id', process.env.IMS_CLIENT_ID)
-  params.append('client_secret', process.env.IMS_CLIENT_SECRET)
-  params.append('scope', process.env.IMS_SCOPE)
+  params.append('client_id', clientId)
+  params.append('client_secret', clientSecret)
+  params.append('scope', scope)
 
   const response = await fetch('https://ims-na1.adobelogin.com/ims/token/v3', {
     method: 'POST',
