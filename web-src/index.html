@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory Manager</title>
+
+  <!-- Modern Font (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="index.css">
+  <script src="./src/index.js" type="module"></script>
+</head>
+
+<body>
+  <div class="main-container">
+    <header class="header">
+      <h1 class="title">Inventory Manager</h1>
+    </header>
+
+    <!-- Add Item Form -->
+    <div class="card">
+      <div class="form-grid">
+        <div class="input-group">
+          <label class="label" for="model">Model</label>
+          <input type="text" id="model" class="input" placeholder="e.g. RR T 125">
+        </div>
+
+        <div class="input-group">
+          <label class="label" for="brand">Brand</label>
+          <input type="text" id="brand" class="input" placeholder="e.g. BETA">
+        </div>
+
+        <div class="input-group">
+          <label class="label" for="availableYears">Available Years</label>
+          <input type="text" id="availableYears" class="input" placeholder="e.g. 2022, 2023, 2024">
+        </div>
+
+        <button id="addBtn" class="btn btn-primary">
+          Add New Item
+        </button>
+      </div>
+
+      <div id="status" class="status-msg"></div>
+    </div>
+
+    <!-- Search Form -->
+    <div class="card">
+      <h2 class="section-title">Search Inventory</h2>
+      <div class="form-grid">
+        <div class="input-group">
+          <label class="label" for="searchBrand">Brand</label>
+          <select id="searchBrand" class="input">
+            <option value="">Select Brand</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label class="label" for="searchYear">Year</label>
+          <select id="searchYear" class="input" disabled>
+            <option value="">Select Year</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label class="label" for="searchModel">Model</label>
+          <select id="searchModel" class="input" disabled>
+            <option value="">Select Model</option>
+          </select>
+        </div>
+        <button id="searchBtn" class="btn btn-primary">
+          Search
+        </button>
+      </div>
+    </div>
+
+    <!-- Inventory Grid -->
+    <div id="inventoryList" class="inventory-grid">
+      <!-- JS will populate this -->
+      <div class="empty-state">Loading inventory...</div>
+    </div>
+  </div>
+</body>
+
+</html>
