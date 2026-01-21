@@ -140,9 +140,9 @@ function errorResponse(statusCode, message, logger) {
 async function getIMSBearerToken() {
   const params = new URLSearchParams()
   params.append('grant_type', 'client_credentials')
-  params.append('client_id', '5a74825883a245ffa1d4400a8a18e5d8')
-  params.append('client_secret', 'p8e-uiTMvzH1qvOIl4NUZF99TAhbqQMHyxcp')
-  params.append('scope', 'AdobeID,openid,read_organizations,additional_info.projectedProductContext,additional_info.roles,adobeio_api,read_client_secret,manage_client_secrets,event_receiver_api,org.read,profile,commerce.accs,email')
+  params.append('client_id', process.env.IMS_CLIENT_ID)
+  params.append('client_secret', process.env.IMS_CLIENT_SECRET)
+  params.append('scope', process.env.IMS_SCOPE)
 
   const response = await fetch('https://ims-na1.adobelogin.com/ims/token/v3', {
     method: 'POST',
